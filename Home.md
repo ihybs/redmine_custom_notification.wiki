@@ -12,3 +12,26 @@ redmine_custom_notification
 * メールのSubjectに任意のフィールドを埋め込める（とりあえず１フィールドのみ）
 * 本プラグインの機能はロールと紐づき利用可能なロール制御ができる
 
+## メールイメージ
+
+***
+To: test@example.com
+Cc: carbon-copy@example.com
+Subject: Redmine ticket (Issue_number_1)
+
+Your issue is here! Please update or solve the issue.
+
+<Date&Time>      2015/1/10 11:00 UTC
+<Program Name>   Sample Prog.
+<Source Name>    sample.rb
+<Charge>　　　　　Takashi T
+<Tel>            012-345-678-90
+<Memo>           Error occurred when sample progress...
+                 Please check the sample function.
+
+Thanks for your report.
+***
+
+aaa
+aa
+aa
