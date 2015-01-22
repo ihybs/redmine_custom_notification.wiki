@@ -14,7 +14,7 @@ redmine_custom_notification
 
 ## メールイメージ
 
-***
+```
 To: test@example.com
 Cc: carbon-copy@example.com
 Subject: Redmine ticket (Issue_number_1)
@@ -30,7 +30,7 @@ Your issue is here! Please update or solve the issue.
                  Please check the sample function.
 
 Thanks for your report.
-***
+```
 
 aaa
 aa
