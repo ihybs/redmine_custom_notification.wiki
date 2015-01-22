@@ -31,7 +31,3 @@ Your issue is here! Please update or solve the issue.
 
 Thanks for your report.
 ```
-
-aaa
-aa
-aa
